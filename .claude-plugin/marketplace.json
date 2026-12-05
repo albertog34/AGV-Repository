@@ -1,0 +1,8 @@
+{
+  "name": "agv-repository",
+  "owner": { "name": "albertog34" },
+  "description": "Skills personales de AGV-Repository",
+  "plugins": [
+    { "name": "agv-skills", "source": "./.agents", "description": "Todas las skills de .agents/skills" }
+  ]
+}
